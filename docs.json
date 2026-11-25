@@ -49,7 +49,7 @@
     "metatags": {
       "canonical": "https://docs.gettrillion.ai",
       "description": "Connect the AI you already use. Trillion helps it find the needle mover and get it done.",
-      "keywords": "Trillion, needle mover, AI tools, Claude Code, Codex, ChatGPT, Claude Desktop, Cursor, MCP, decisions, spaces, files",
+      "keywords": "Trillion, needle mover, AI tools, Claude Code, Codex, ChatGPT, Claude Desktop, Cursor, MCP, Workshop, tools",
       "robots": "index, follow",
       "googlebot": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
       "application-name": "Trillion",
@@ -72,14 +72,6 @@
   "navbar": {
     "links": [
       {
-        "label": "Use cases",
-        "href": "https://app.gettrillion.ai/share/trillion-use-cases"
-      },
-      {
-        "label": "Compare",
-        "href": "https://app.gettrillion.ai/share/trillion-compared"
-      },
-      {
         "label": "gettrillion.ai",
         "href": "https://gettrillion.ai"
       }
@@ -99,7 +91,8 @@
             "group": "Get started",
             "pages": [
               "index",
-              "quickstart"
+              "quickstart",
+              "how-it-works"
             ]
           },
           {
@@ -117,58 +110,11 @@
             ]
           },
           {
-            "group": "Use Trillion",
-            "pages": [
-              "use/decisions",
-              "use/spaces",
-              "use/files",
-              "use/messages-and-handoffs",
-              "use/pursuits-and-progress"
-            ]
-          },
-          {
             "group": "Apps",
             "pages": [
               "apps/overview",
               "apps/chrome-extension",
               "apps/iphone"
-            ]
-          },
-          {
-            "group": "For builders",
-            "pages": [
-              "harness/overview",
-              "harness/decide-before-building",
-              "harness/record-every-message",
-              "harness/other-hooks"
-            ]
-          }
-        ]
-      },
-      {
-        "tab": "Tool reference",
-        "groups": [
-          {
-            "group": "Tool reference",
-            "pages": [
-              "reference/overview",
-              "reference/setup-and-goals",
-              "reference/decisions",
-              "reference/messages",
-              "reference/tools",
-              "reference/workflows",
-              "reference/automations",
-              "reference/files",
-              "reference/hand-off",
-              "reference/spaces",
-              "reference/sharing",
-              "reference/people",
-              "reference/communities",
-              "reference/sessions",
-              "reference/writing",
-              "reference/lists-and-screen",
-              "reference/posts-and-links",
-              "reference/public-apps"
             ]
           }
         ]

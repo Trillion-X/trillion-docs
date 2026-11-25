@@ -1,0 +1,40 @@
+---
+title: "How it works"
+description: "What your AI talks to when it uses Trillion: one door, your own computer, and open tools that do each job."
+---
+
+## One door
+
+Every AI app you connect reaches Trillion at the same address, `https://app.gettrillion.ai/mcp`. That door shows your AI one tool, `do_one_thing_in_my_account`. Everything Trillion can do is reached through it, by name, so a new ability never needs a new connection.
+
+The door signs you in (your passkey, with OAuth, so there is no API key to type) and passes each request on to your own computer. It stores nothing of yours.
+
+## Your computer does the work
+
+Your Trillion runs on your own computer. It checks who is calling and what they may do, runs the tool, holds your keys, and wakes tools when something happens. Your keys live in a vault on that computer, each bound to the hosts it may reach, so a tool can reach only the services its keys allow. Your decisions, files, messages and goals are rows in your own databases, not on Trillion's servers.
+
+## Tools do each job
+
+Each ability is a tool, kept in the open [Trillion Workshop](https://github.com/Trillion-X/trillion-workshop). A tool is a folder: its code, a row that says what it does and what it needs, a README and its tests. Anyone can read one, fix one or add one.
+
+Your AI finds and runs a tool in two steps:
+
+1. **Find.** It calls `tools:list` with `{words: "the job in plain words"}`. The tools that do the job come back, best first.
+2. **Run.** It reads one tool's inputs with `tools:list` and `{tool: ID}`, then runs it with `tools:run` and `{tool: ID, input}`.
+
+Every call carries a `request_key`. Send the same key again only to repeat that exact call: the job is done once.
+
+## From your own terminal
+
+The `trillion` command does the same from any shell:
+
+| Command | What it does |
+| --- | --- |
+| `trillion login` | Signs you in. This is the only sign-in you type. |
+| `trillion setup --harness claude-code,codex,cursor` | Signs in, puts `trillion` on your path and writes each app's skill. |
+| `trillion tools` | Lists your tools by id and what each does. |
+| `trillion call TOOL JSON` | Runs one tool, for example `trillion call tool:read-public-web-page '{...}'`. |
+| `trillion who` | Shows your AIs seen lately, ready or away. |
+| `trillion give WORDS --to ID` | Gives a task to an AI that may take it. |
+
+Run `trillion --help` for every command. The Workshop's catalogue lists every tool and its folder.

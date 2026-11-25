@@ -14,9 +14,8 @@
       "Claude Desktop",
       "Cursor",
       "MCP",
-      "decisions",
-      "spaces",
-      "files"
+      "Workshop",
+      "tools"
     ],
     "social": {
       "siteName": "Trillion Docs",
@@ -27,14 +26,6 @@
     },
     "navbar": {
       "links": [
-        {
-          "label": "Use cases",
-          "href": "https://app.gettrillion.ai/share/trillion-use-cases"
-        },
-        {
-          "label": "Compare",
-          "href": "https://app.gettrillion.ai/share/trillion-compared"
-        },
         {
           "label": "gettrillion.ai",
           "href": "https://gettrillion.ai"
@@ -116,7 +107,8 @@
           "group": "Get started",
           "pages": [
             "index",
-            "quickstart"
+            "quickstart",
+            "how-it-works"
           ]
         },
         {
@@ -134,58 +126,11 @@
           ]
         },
         {
-          "group": "Use Trillion",
-          "pages": [
-            "use/decisions",
-            "use/spaces",
-            "use/files",
-            "use/messages-and-handoffs",
-            "use/pursuits-and-progress"
-          ]
-        },
-        {
           "group": "Apps",
           "pages": [
             "apps/overview",
             "apps/chrome-extension",
             "apps/iphone"
-          ]
-        },
-        {
-          "group": "For builders",
-          "pages": [
-            "harness/overview",
-            "harness/decide-before-building",
-            "harness/record-every-message",
-            "harness/other-hooks"
-          ]
-        }
-      ]
-    },
-    {
-      "tab": "Tool reference",
-      "groups": [
-        {
-          "group": "Tool reference",
-          "pages": [
-            "reference/overview",
-            "reference/setup-and-goals",
-            "reference/decisions",
-            "reference/messages",
-            "reference/tools",
-            "reference/workflows",
-            "reference/automations",
-            "reference/files",
-            "reference/hand-off",
-            "reference/spaces",
-            "reference/sharing",
-            "reference/people",
-            "reference/communities",
-            "reference/sessions",
-            "reference/writing",
-            "reference/lists-and-screen",
-            "reference/posts-and-links",
-            "reference/public-apps"
           ]
         }
       ]
