@@ -4,26 +4,26 @@
 
 ## Guides: Get started
 
-- [Welcome to Trillion](https://docs.gettrillion.ai/): Trillion helps your AI find the needle mover, then gives it the tools, people and files to get it done.
-- [Quickstart](https://docs.gettrillion.ai/quickstart): Connect your AI to Trillion and ask for your first job in a few minutes.
-- [How it works](https://docs.gettrillion.ai/how-it-works): What your AI talks to when it uses Trillion: one door, your own computer, and open tools that do each job.
+- [Welcome to Trillion](https://github.com/Trillion-X/trillion-docs/blob/main/index.mdx): Trillion helps your AI find the needle mover, then gives it the tools, people and files to get it done.
+- [Quickstart](https://github.com/Trillion-X/trillion-docs/blob/main/quickstart.mdx): Connect your AI to Trillion and ask for your first job in a few minutes.
+- [How it works](https://github.com/Trillion-X/trillion-docs/blob/main/how-it-works.mdx): What your AI talks to when it uses Trillion: one door, your own computer, and open tools that do each job.
 
 ## Guides: Connect your AI
 
-- [Connect your AI](https://docs.gettrillion.ai/connect/overview): Add Trillion to the AI app you already use. One address, one sign-in, every app.
-- [Claude Code](https://docs.gettrillion.ai/connect/claude-code): Add Trillion to Claude Code in your terminal with one command.
-- [Codex](https://docs.gettrillion.ai/connect/codex): Add Trillion to Codex in your terminal, the Codex app and the editor extension.
-- [ChatGPT](https://docs.gettrillion.ai/connect/chatgpt): Add Trillion to ChatGPT in your web browser with Developer mode.
-- [Claude](https://docs.gettrillion.ai/connect/claude-desktop): Add Trillion to claude.ai and the Claude desktop app as a custom connector.
-- [Cursor](https://docs.gettrillion.ai/connect/cursor): Add Trillion to the Cursor editor with one click, or by hand in mcp.json.
-- [Gemini CLI](https://docs.gettrillion.ai/connect/gemini-cli): Add Trillion to Gemini in your terminal as a remote MCP server.
-- [Muse and other chat AIs](https://docs.gettrillion.ai/connect/muse): Connect Muse (Meta's AI), or any AI with no settings screen for this, by sending it a message.
-- [Any other AI app](https://docs.gettrillion.ai/connect/other-apps): Connect any app that can add an MCP server or a connector, and the values an app builder needs.
+- [Connect your AI](https://github.com/Trillion-X/trillion-docs/blob/main/connect/overview.mdx): Add Trillion to the AI app you already use. One address, one sign-in, every app.
+- [Claude Code](https://github.com/Trillion-X/trillion-docs/blob/main/connect/claude-code.mdx): Add Trillion to Claude Code in your terminal with one command.
+- [Codex](https://github.com/Trillion-X/trillion-docs/blob/main/connect/codex.mdx): Add Trillion to Codex in your terminal, the Codex app and the editor extension.
+- [ChatGPT](https://github.com/Trillion-X/trillion-docs/blob/main/connect/chatgpt.mdx): Add Trillion to ChatGPT in your web browser with Developer mode.
+- [Claude](https://github.com/Trillion-X/trillion-docs/blob/main/connect/claude-desktop.mdx): Add Trillion to claude.ai and the Claude desktop app as a custom connector.
+- [Cursor](https://github.com/Trillion-X/trillion-docs/blob/main/connect/cursor.mdx): Add Trillion to the Cursor editor with one click, or by hand in mcp.json.
+- [Gemini CLI](https://github.com/Trillion-X/trillion-docs/blob/main/connect/gemini-cli.mdx): Add Trillion to Gemini in your terminal as a remote MCP server.
+- [Muse and other chat AIs](https://github.com/Trillion-X/trillion-docs/blob/main/connect/muse.mdx): Connect Muse (Meta's AI), or any AI with no settings screen for this, by sending it a message.
+- [Any other AI app](https://github.com/Trillion-X/trillion-docs/blob/main/connect/other-apps.mdx): Connect any app that can add an MCP server or a connector, and the values an app builder needs.
 
 ## Guides: Apps
 
-- [Every way to reach Trillion](https://docs.gettrillion.ai/apps/overview): The Trillion apps for your phone and browser, and every AI app you can connect, with where to get each one.
-- [Chrome extension](https://docs.gettrillion.ai/apps/chrome-extension): Send to Trillion sends any page, post, picture or selection from your browser to your AIs, with what you want done with it.
-- [iPhone app](https://docs.gettrillion.ai/apps/iphone): The Trillion app for iPhone: sign in with your passkey and put Add to Trillion in every Share sheet.
+- [Every way to reach Trillion](https://github.com/Trillion-X/trillion-docs/blob/main/apps/overview.mdx): The Trillion apps for your phone and browser, and every AI app you can connect, with where to get each one.
+- [Chrome extension](https://github.com/Trillion-X/trillion-docs/blob/main/apps/chrome-extension.mdx): Send to Trillion sends any page, post, picture or selection from your browser to your AIs, with what you want done with it.
+- [iPhone app](https://github.com/Trillion-X/trillion-docs/blob/main/apps/iphone.mdx): The Trillion app for iPhone: sign in with your passkey and put Add to Trillion in every Share sheet.
 
 Open Trillion: https://app.gettrillion.ai

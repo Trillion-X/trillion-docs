@@ -1,17 +1,16 @@
 # Trillion docs
 
-The public help site for Trillion at https://docs.gettrillion.ai, built with Mintlify: how to connect your AI, how Trillion works, and how to install its apps. The tools themselves are read in the open [Trillion Workshop](https://github.com/Trillion-X/trillion-workshop), not here.
+The help pages for Trillion: how to connect your AI, how Trillion works, and how to install its apps. Start at https://gettrillion.ai/docs, or read the pages right here, from [the welcome page](index.mdx) and [the quickstart](quickstart.mdx) on. The tools themselves are read in the open [Trillion Workshop](https://github.com/Trillion-X/trillion-workshop), not here.
 
 ## Files
 
 | File | Purpose |
 |---|---|
-| `docs.manifest.json` | The one place site facts and navigation live: name, description, search prompt, navbar links, SEO text, fonts, which Trillion looks are light and dark, and every tab, group and page route. Adding a page is one route here. |
+| `docs.manifest.json` | The one place site facts and navigation live: name, description, where the docs begin (`canonicalUrl`), where each page is read (`pagesUrl`), search prompt, navbar links, SEO text, fonts, which Trillion looks are light and dark, and every tab, group and page route. Adding a page is one route here. |
 | `scripts/generate-docs.mjs` | Writes `docs.json`, `theme.css`, `theme.js` and `llms.txt` from the manifest; `--check` fails when any of them is out of date. Colours come from the Trillion app's own looks through the app's own resolver. |
 | `scripts/validate-docs.mjs` | Fails when a page is missing from the navigation, a navigation route has no page, or a link inside a page lands nowhere. What counts as a page skips everything `.mintignore` keeps off the site. |
 | `scripts/validate-public-boundary.mjs` | Fails when a file holds a local computer path, a retired product name, leftover starter-kit text or an unfinished-work marker. |
-| `scripts/check-live-docs.mjs` | Says whether docs.gettrillion.ai shows this repository: compares the live `/llms.txt` with `llms.txt` here; `--wait-seconds N` waits for a new build; fails naming the Mintlify Git Settings fix. Reads only the public site. |
-| `.github/workflows/docs.yml` | On every push and pull request runs `npm run docs:check`; after a push to main waits up to 15 minutes for the live site to show it, and every six hours checks the live site again, so old docs fail loudly. |
+| `.github/workflows/docs.yml` | On every push and pull request runs `npm run docs:check`. |
 | `docs.json` | Generated Mintlify settings and navigation. Never edit by hand. |
 | `theme.css` | Generated: the font faces plus every look variable as `--trillion-*`, light under `:root`, dark under `html.dark`. Never edit by hand. |
 | `theme.js` | Generated: keeps the browser's bar colour (`theme-color`) on the look's page colour as light and dark switch. Never edit by hand. |
@@ -20,7 +19,7 @@ The public help site for Trillion at https://docs.gettrillion.ai, built with Min
 | `index.mdx` | The welcome page: what Trillion is, and cards to the main guides. |
 | `quickstart.mdx`, `how-it-works.mdx`, `connect/`, `apps/` | The guide pages: how the one door and the tools work, how to connect each AI app, and the phone and browser apps; each page's title and description live in its own frontmatter. |
 | `images/` | Screenshots used by the pages. |
-| `proxy/` | The Cloudflare Worker that answers at docs.gettrillion.ai and forwards to the Mintlify deployment (`trillion.mintlify.site`). |
+| `proxy/` | The Cloudflare Worker that put a Mintlify copy of these pages at an address of its own. Paused since October 23, 2026; nothing links there. |
 | `logo/light.svg` | Black needle with the red thread on a transparent background, shown in light mode. |
 | `logo/dark.svg` | White needle with the red thread on a transparent background, shown in dark mode. |
 | `favicon.svg` | White needle on black, squared, for the browser tab. |
@@ -57,4 +56,4 @@ The light look is `trillion` (the look every new Trillion account starts with) a
 
 **Depends on:** the Trillion repository's `src/workspace/looks.json` and `parts/screen-look/read-data/resolve-screen-look-palette.js` (at generate time only; the generated files are committed), the `mint` CLI, Node 24 LTS (installed by `npm install`).
 
-**Depended on by:** Mintlify's hosting for docs.gettrillion.ai, and the links from gettrillion.ai and app.gettrillion.ai.
+**Depended on by:** everyone who reads the pages here, and AIs that start from `llms.txt`.

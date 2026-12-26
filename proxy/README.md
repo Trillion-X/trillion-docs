@@ -1,5 +1,7 @@
 # proxy/
 
+**Paused since October 23, 2026.** The docs begin at https://gettrillion.ai/docs.
+
 The Cloudflare Worker that answers at docs.gettrillion.ai and forwards every request to the Mintlify deployment, so the docs keep Trillion's own address without a separate DNS change.
 
 ## Files
@@ -18,4 +20,4 @@ The Cloudflare Worker that answers at docs.gettrillion.ai and forwards every req
 ## Dependencies
 
 **Depends on:** the Mintlify deployment of this repo (`<subdomain>.mintlify.site`, with docs.gettrillion.ai added as its custom domain in the Mintlify dashboard); the gettrillion.ai zone on Cloudflare; `wrangler` signed in to that account.
-**Depended on by:** everyone reading docs.gettrillion.ai; app.gettrillion.ai/docs redirects here.
+**Depended on by:** nothing while it is paused; app.gettrillion.ai/docs leads to https://gettrillion.ai/docs.

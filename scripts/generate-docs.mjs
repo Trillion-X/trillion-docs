@@ -219,7 +219,7 @@ const llms = pageFailures.length ? null : [
     '',
     ...group.pages.map((route) => {
       const page = pageByRoute.get(route);
-      return `- [${page.title}](${site.canonicalUrl}/${route === 'index' ? '' : route}): ${page.description}`;
+      return `- [${page.title}](${site.pagesUrl}/${route}.mdx): ${page.description}`;
     }),
     '',
   ])),

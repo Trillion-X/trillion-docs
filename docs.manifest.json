@@ -2,7 +2,8 @@
   "site": {
     "name": "Trillion",
     "description": "Trillion helps your AI find the needle mover, then gives it the tools, people and files to get it done.",
-    "canonicalUrl": "https://docs.gettrillion.ai",
+    "canonicalUrl": "https://gettrillion.ai/docs",
+    "pagesUrl": "https://github.com/Trillion-X/trillion-docs/blob/main",
     "searchPrompt": "Search Trillion docs...",
     "keywords": [
       "Trillion",

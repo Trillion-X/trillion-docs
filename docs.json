@@ -21,7 +21,7 @@
   "logo": {
     "light": "/logo/light.svg",
     "dark": "/logo/dark.svg",
-    "href": "https://docs.gettrillion.ai"
+    "href": "https://gettrillion.ai/docs"
   },
   "favicon": "/favicon.svg",
   "fonts": {
@@ -47,7 +47,7 @@
   "seo": {
     "indexing": "navigable",
     "metatags": {
-      "canonical": "https://docs.gettrillion.ai",
+      "canonical": "https://gettrillion.ai/docs",
       "description": "Connect the AI you already use. Trillion helps it find the needle mover and get it done.",
       "keywords": "Trillion, needle mover, AI tools, Claude Code, Codex, ChatGPT, Claude Desktop, Cursor, MCP, Workshop, tools",
       "robots": "index, follow",
@@ -57,7 +57,7 @@
       "format-detection": "telephone=no",
       "og:site_name": "Trillion Docs",
       "og:type": "website",
-      "og:url": "https://docs.gettrillion.ai",
+      "og:url": "https://gettrillion.ai/docs",
       "og:title": "Trillion Docs",
       "og:description": "Connect the AI you already use. Trillion helps it find the needle mover and get it done.",
       "og:image": "https://gettrillion.ai/share/home-needle-thread.png",
